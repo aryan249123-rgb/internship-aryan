@@ -64,7 +64,7 @@ export default function CTA() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-white/30 text-white hover:bg-white/10 hover:text-white"
+                className="border-white/30 text-orange-400"
                 asChild
               >
                 <Link href="#robotics">
